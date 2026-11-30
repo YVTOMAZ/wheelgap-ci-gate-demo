@@ -1,0 +1,10 @@
+[project]
+name = "wheelgap-ci-gate-demo"
+version = "0.1.0"
+description = "Demo repo for wheelgap CI gate screenshots"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
